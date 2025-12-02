@@ -2,7 +2,7 @@
   "name": "Dark iOS Theme",
   "version": "1.0.0",
   "author": "bakr4004-droid",
-  "description": "ثيم داكن بسيط مستوحى من iOS - ألوان أنيقة وخطوط نظامية",
+  "description": "Dark minimal iOS-inspired theme",
   "settings": {
     "primary_color": "#0a84ff",
     "background_color": "#050812",
